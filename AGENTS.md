@@ -1,24 +1,16 @@
 # Istruzioni obbligatorie — Libro giornale, partita doppia e liquidazione IVA
 
-> **A chi legge questo file (assistente AI):** questo repository è la fonte canonica delle istruzioni personali dello studente per questi esercizi.
+Questo repository contiene il protocollo TPSC. Usa il prompt qui sotto come avvio e leggi tutte le sezioni prima di svolgere l'esercizio.
+
+## 0. Prompt da copiare per ogni esercizio
+
+> Svolgi solo le parti che ti chiedo. Leggi prima l'intera traccia, poi tutto il [protocollo TPSC in AGENTS.md](https://github.com/arancione3000/tpsc-contabilita-protocollo/blob/feat/controllo-giornale-20261203/AGENTS.md). Usa il piano dei conti di quella stessa versione.
 >
-> **Ordine operativo obbligatorio per ogni nuovo esercizio:**
-> 1. Leggi **integralmente il testo dell'esercizio inviato dallo studente** prima di iniziare.
-> 2. Poi leggi **integralmente questo file `AGENTS.md`**.
-> 3. Consulta anche [`piano-dei-conti.md`](piano-dei-conti.md) e, se una denominazione è dubbia, confrontala con le fotografie originali nelle cartelle `riferimenti/`.
-> 4. Solo dopo svolgi l'esercizio applicando tutte le regole qui sotto.
-> 5. Se il repository è accessibile, preferisci sempre la versione corrente dei file del repository a copie vecchie ricordate da chat precedenti.
-
-## 0. Procedura da seguire per ogni esercizio
-
-1. Leggi l'intero testo dell'esercizio prima di scrivere qualunque scrittura.
-2. Per ogni operazione individua: quali conti sono coinvolti, se sono finanziari o economici, se stanno aumentando o diminuendo.
-3. Applica le regole delle Sezioni 1-4.
-4. Usa **esclusivamente** i conti elencati nella Sezione 5 e in [`piano-dei-conti.md`](piano-dei-conti.md). Non crearne di nuovi anche se sembrano plausibili: se manca un conto necessario, segnalalo invece di inventarlo.
-5. Se l'operazione dipende da un'aliquota, una soglia, una scadenza o un regime particolare, verifica che l'informazione sia ancora aggiornata invece di affidarti solo alla memoria (vedi Sezione 6).
-6. Prima di mostrare la risposta, passa dalla checklist della Sezione 7. Correggi ogni scrittura che non la supera.
-7. Se sei incerto tra due trattamenti contabili possibili, dillo esplicitamente e motiva la scelta fatta, invece di deciderne uno in silenzio.
-8. Se per completare una scrittura hai dovuto assumere qualcosa non specificato nel testo, dichiaralo nella risposta.
+> Prima di scegliere i conti, **apri come immagini le foto delle pagine pertinenti (588 e/o 589)** dai link della sezione 5. Per ogni conto confronta visivamente **codice e denominazione** con la trascrizione. Aprire il link, vedere la pagina GitHub o leggere il testo trascritto non significa aver letto la foto. Usa solo i conti autorizzati; se non riesci a leggere una riga, applica la procedura della sezione 5 e non indovinare.
+>
+> Per ogni operazione, individua i conti e le variazioni, decidi Dare/Avere secondo le sezioni 1–4, fai i calcoli e usa il formato richiesto. Verifica le regole normative solo quando servono (sezione 6). Se manca un dato o ci sono due trattamenti plausibili, dillo apertamente.
+>
+> Prima di consegnare, esegui la checklist della sezione 7: verifica che ogni singola scrittura quadri, non solo il totale. Chiudi con una riga “Fonti conti: …” indicando le pagine e le righe effettivamente leggibili e quali conti restano da verificare.
 
 ## 1. Il metodo della partita doppia
 
@@ -206,25 +198,21 @@ Se una soluzione precedente è stata corretta, individua sempre **perché** era 
 
 ## 5. Piano dei conti autorizzato
 
-Il piano dei conti autorizzato è **quello fotografato nelle pagine 588-589** e trascritto integralmente in:
+La fonte per **codice e denominazione** è il piano fotografato nelle pagine 588–589. Usa [la trascrizione](piano-dei-conti.md) come indice e per il confronto, non come prova di aver visto la riga sulla foto.
 
-**[`piano-dei-conti.md`](piano-dei-conti.md)**
+| Pagina | Foto nel repository | File immagine diretto (Raw) |
+|---|---|---|
+| 588 | [Apri la foto](riferimenti/piano-dei-conti-pag-588.jpg) | [JPEG 588](https://raw.githubusercontent.com/arancione3000/tpsc-contabilita-protocollo/2c61d8352d1ade918c97553ba6fa054210b7ae5a/riferimenti/piano-dei-conti-pag-588.jpg) |
+| 589 | [Apri la foto](riferimenti/piano-dei-conti-pag-589.jpg) | [JPEG 589](https://raw.githubusercontent.com/arancione3000/tpsc-contabilita-protocollo/2c61d8352d1ade918c97553ba6fa054210b7ae5a/riferimenti/piano-dei-conti-pag-589.jpg) |
 
-Le fotografie originali sono:
+Usa prima i file nella versione del repository che stai leggendo. I link Raw fissano la copia verificata di queste due foto come alternativa se GitHub mostra solo il riquadro di anteprima; non usarli al posto di eventuali foto aggiornate. Le foto attuali sono a bassa risoluzione e la copia di **pag. 589 è incompleta**: scaricarla correttamente non rende leggibile la parte mancante.
 
-- [`riferimenti/piano-dei-conti-pag-588.jpg`](riferimenti/piano-dei-conti-pag-588.jpg)
-- [`riferimenti/piano-dei-conti-pag-589.jpg`](riferimenti/piano-dei-conti-pag-589.jpg)
+### Se la foto non basta
 
-### Regola bloccante
-
-**Non usare conti esterni all'elenco. Non inventare denominazioni.**
-
-Se un esercizio richiede apparentemente un conto non presente:
-
-1. ricontrolla il testo dell'esercizio;
-2. ricontrolla `piano-dei-conti.md`;
-3. se resta assente, scrivi chiaramente che il conto necessario non compare nel piano autorizzato;
-4. chiedi conferma allo studente prima di introdurre qualunque denominazione esterna.
+- **Riga leggibile e concorde:** usa il codice e il nome esatti; indica la pagina controllata.
+- **Foto non accessibile o riga illeggibile:** indica cosa non hai potuto verificare. Chiedi solo la pagina interessata o un ritaglio della riga, non tutto il libro. Puoi proseguire con le parti certe; se riporti un conto dalla sola trascrizione, marcalo **provvisorio, non verificato sulla foto**.
+- **Foto e trascrizione non concordano:** segnala la differenza; non scegliere in silenzio. Se non puoi distinguere la riga con certezza, lasciala da verificare.
+- **Conto assente:** ricontrolla traccia, foto e trascrizione. Non inventare codici o sinonimi e non usare conti esterni come se fossero autorizzati. Se sembra necessario un conto esterno, dichiaralo e chiedi conferma prima di introdurlo.
 
 ## 6. Verifica normativa — parte obbligatoria quando pertinente
 
@@ -241,7 +229,7 @@ Non fingere una verifica online se non è stata effettivamente eseguita. Se l'ac
 - [ ] Ho letto l'intero esercizio prima di registrare?
 - [ ] Ho letto integralmente questo `AGENTS.md`?
 - [ ] In ogni scrittura, **Totale Dare = Totale Avere**?
-- [ ] Ogni conto usato è presente in `piano-dei-conti.md`?
+- [ ] Per ogni conto ho verificato codice e nome sulla riga della foto e confrontato la trascrizione, oppure ho indicato il limite e lasciato il conto provvisorio o sospeso?
 - [ ] L'aliquota IVA applicata è quella indicata/corretta per l'operazione?
 - [ ] Numerazione progressiva e date sono coerenti e in ordine cronologico?
 - [ ] Se è presente una liquidazione IVA, il confronto debito/credito e il verso del saldo finale sono corretti?
@@ -255,4 +243,4 @@ Non fingere una verifica online se non è stata effettivamente eseguita. Se l'ac
 - [ ] Nei mastri IVA ho controllato anche la colonna Dare/Avere, non solo i totali?
 - [ ] Ho corretto tutti gli errori trovati prima di mostrare il risultato?
 
-**Se anche un solo punto non è soddisfatto, correggere prima di rispondere.**
+**Correggi gli errori prima di consegnare. Se un dato essenziale non si può verificare, separa ciò che è certo da ciò che resta provvisorio o sospeso.**

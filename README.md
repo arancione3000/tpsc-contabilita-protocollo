@@ -6,19 +6,13 @@ Istruzioni da applicare agli esercizi di **libro giornale, partita doppia e liqu
 
 - **[`AGENTS.md`](AGENTS.md)** — prompt/protocollo completo e vincolante da leggere prima di svolgere gli esercizi.
 - **[`piano-dei-conti.md`](piano-dei-conti.md)** — trascrizione del piano dei conti autorizzato delle pagine 588-589.
-- **`riferimenti/`** — fotografie originali del piano dei conti.
+- **`riferimenti/`** — foto di riferimento del piano dei conti.
 
-## Workflow per l'assistente AI
+## Usa il protocollo in una chat
 
-Quando lo studente invia un esercizio:
+Apri [il prompt da copiare](AGENTS.md#0-prompt-da-copiare-per-ogni-esercizio) nella versione del repository che vuoi usare. Incolla il blocco insieme alla traccia e, se la chat non può aprire i link come immagini, allega solo la foto della pagina o il ritaglio pertinente.
 
-1. leggere tutto l'esercizio;
-2. recuperare e leggere integralmente `AGENTS.md` da questo repository;
-3. consultare `piano-dei-conti.md` e, se necessario, le fotografie originali;
-4. svolgere l'esercizio;
-5. eseguire la checklist finale prima di consegnare.
-
-Il repository è la **fonte canonica**: se le istruzioni vengono aggiornate qui, usare la versione più recente.
+[Pagine 588 e 589 del piano dei conti](AGENTS.md#5-piano-dei-conti-autorizzato): le foto sono nel repository e sono disponibili anche come file diretti. La copia di pag. 589 è incompleta; per le righe mancanti serve una foto più nitida.
 
 ## Controllo rapido del libro giornale
 
